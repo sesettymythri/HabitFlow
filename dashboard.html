@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HabitFlow - Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+    <div class="header">
+        <h2>HabitFlow</h2>
+        <p>Welcome Back 👋</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+
+        <div class="card">
+            <h3>🔥 Streak</h3>
+            <p id="streak">5 Days</p>
+        </div>
+
+        <div class="card">
+            <h3>✅ Completed</h3>
+            <p id="completed">0 Today</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Score</h3>
+            <p id="score">0%</p>
+        </div>
+
+    </div>
+
+    <!-- Today's Habits -->
+    <div class="section">
+
+        <h3>Today's Habits</h3>
+
+        <div class="habit">
+            <span>💧 Drink Water</span>
+            <button onclick="completeHabit(this)">Done</button>
+        </div>
+
+        <div class="habit">
+            <span>📚 Study 2 Hours</span>
+            <button onclick="completeHabit(this)">Done</button>
+        </div>
+
+        <div class="habit">
+            <span>🏋 Workout</span>
+            <button onclick="completeHabit(this)">Done</button>
+        </div>
+
+        <!-- New habits will appear here -->
+        <div id="habitList"></div>
+
+    </div>
+
+    <!-- Add Habit Button -->
+    <div class="add-btn">
+        <button onclick="addHabit()">+ Add Habit</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
